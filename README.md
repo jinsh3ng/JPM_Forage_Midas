@@ -94,6 +94,8 @@ This project taught me way more about backend engineering than my previous full-
  
 **H2 & JPA** — H2 is a lightweight in-memory database that runs inside the application (no external setup needed), and JPA is a framework that lets you interact with the database using Java objects instead of writing raw SQL. This gave me a good idea of how databases and ORM work in Spring Boot. Writing `@ManyToOne` relationships and using `CrudRepository` showed me how JPA handles the SQL under the hood, and I liked how you can swap from H2 to PostgreSQL just by changing a config line — no Java code changes needed.
 
+**Architectural decisions** — Task 5 had an interesting discussion about whether to add the balance endpoint to Midas Core or spin up a new service. A separate service would be cleaner since Midas Core's main job is processing transactions, not serving user queries. But the feature was small enough that the extra deployment overhead wasn't worth it. The decision was to keep it in Midas Core for now, and split it out later if more endpoints are needed. Made me appreciate that there isn't always a "correct" architecture — it depends on context, and "good enough now, refactor later" is a valid choice.
+
 Overall, the most useful thing was just seeing how all these pieces (Kafka, database, external API, REST endpoint) connect in a real pipeline.
 
 ---
