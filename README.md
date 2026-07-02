@@ -1,5 +1,7 @@
 # Midas Core — JPMorgan Chase Advanced Software Engineering Forage
 
+<img width="1108" height="786" alt="image" src="https://github.com/user-attachments/assets/913b5278-b22d-4aff-a79b-15047e84cae9" />
+
 A simplified banking transaction system built with Spring Boot, Kafka, H2, and Java Persistence API(JPA). The application processes transactions through a Kafka message queue, validates them against business rules, integrates with an external Incentive API, persists records to a database, and exposes REST endpoints for balance retrieval.
 
 > [!NOTE]
